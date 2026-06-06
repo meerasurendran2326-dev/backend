@@ -1,0 +1,31 @@
+{
+  "info": {
+    "name": "Internship API"
+  },
+  "item": [
+    {
+      "name": "Get All Users",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/users"
+      }
+    },
+    {
+      "name": "Create User",
+      "request": {
+        "method": "POST",
+        "body": {
+          "mode": "raw",
+          "raw": "{ \"name\": \"John\", \"email\": \"john@example.com\" }"
+        }
+      }
+    },
+    {
+      "name": "Get User By ID",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/users/1"
+      }
+    }
+  ]
+}
